@@ -4,8 +4,8 @@
   "private": true,
   "description": "TORQ CLUB Fitness - Hyderabad's Biggest Warehouse Gym (Kukatpally)",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
-    "build": "echo Static site ready"
+    "dev": "node init && node server.js",
+    "start": "node init && node server.js",
+    "build": "node init && echo Static site ready"
   }
 }
